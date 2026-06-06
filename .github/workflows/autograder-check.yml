@@ -1,0 +1,17 @@
+name: Autograder Check
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch: # This allows you to manually trigger it
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        
+      # This is the step the autograder is looking for
+      - name: 24f3003222@ds.study.iitm.ac.in
+        run: echo "Hello, world! This is for the autograder."
